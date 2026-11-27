@@ -131,6 +131,7 @@ print(f"Welcome to Python Core Mastery, {name}!")
 
 This repository includes a larger project that demonstrates how Python concepts can be combined into a practical application. The project explores:
 
+
 - Python modules and organization
 - API usage
 - Voice interaction
