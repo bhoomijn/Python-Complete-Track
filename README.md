@@ -8,6 +8,7 @@
 
 A structured learning repository focused on building strong Python fundamentals, logical thinking, practical coding skills, and real-world project experience.
 
+
 ## Overview
 
 This repository is a continuous Python learning journey from beginner concepts to mini projects and advanced application building. It includes hands-on exercises, object-oriented programming, file handling, advanced Python topics, and project-based learning.
